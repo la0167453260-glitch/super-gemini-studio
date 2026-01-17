@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat",
+  "description": "A chat interface to have a back-and-forth conversation with the Gemini API.",
+  "requestFramePermissions": []
+}
